@@ -29,8 +29,8 @@
       "message": ""
     },
     "wuwa": {
-      "active": false,
-      "message": "Updating Mods"
+      "active": true,
+      "message": ""
     },
     "nte": {
       "active": true,
