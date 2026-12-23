@@ -39,6 +39,10 @@
     "nike": {
       "active": true,
       "message": ""
+    },
+    "sla": {
+      "active": false,
+      "message": "Updating Mods"
     }
   }
 }
