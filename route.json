@@ -41,8 +41,8 @@
       "message": ""
     },
     "sla": {
-      "active": false,
-      "message": "Updating Mods"
+      "active": true,
+      "message": ""
     }
   }
 }
